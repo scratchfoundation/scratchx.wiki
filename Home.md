@@ -1,8 +1,3 @@
----
-title: 'Scratch Extensions'
-tagline: 'Extensions for Scratch 2.0'
-layout: default
----
 # Contents
 
 1. [Introduction](#introduction)
@@ -583,4 +578,3 @@ We plan to phase out the older Experimental Extensions platform on Scratch 2.0 a
 
 ##How do I request new features or submit bugs?
 We would love to hear your thoughts and suggestions. Submit them as issues here on our [GitHub repository](https://github.com/LLK/scratchx/issues).
-
