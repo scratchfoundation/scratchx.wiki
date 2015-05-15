@@ -53,21 +53,21 @@ _Need to encourage people to think about backwards compatibility_
 
 Next, to link ScratchX to your hosted file, click on the ‘Load Experimental Extension’ from within the ‘More Blocks’ category in the blocks menu:
 
-![](https://raw.githubusercontent.com/LLK/scratch-extension-docs/scratchx/images/link_to_js_menu.png)
+![](https://raw.githubusercontent.com/LLK/scratchx/wiki/images/link_to_js_menu.png)
 
 This launches a dialogue that prompts you to link to the JavaScript file hosted on Github.io. You’ll need to copy the link to your publicly-hosted JS file on Github and then paste it into the box on the dialogue:
 
-![](https://raw.githubusercontent.com/LLK/scratch-extension-docs/scratchx/images/link_to_github.png)
+![](https://raw.githubusercontent.com/LLK/scratchx/wiki/images/link_to_github.png)
 
 ## Open an SBX File
 
 You can load an SBX (.sbx) file that contains a pointer to your extension from the homepage directly through this element:
 
-![](https://raw.githubusercontent.com/LLK/scratch-extension-docs/scratchx/images/open_ext_files.png)
+![](https://raw.githubusercontent.com/LLK/scratchx/wiki/images/open_ext_files.png)
 
 The same dialogue can be launched from within Scratch by clicking on the green ‘Load Experimental Extension’ in the top right or from within the ‘More Blocks’ section of the blocks menu:
 
-![](https://raw.githubusercontent.com/LLK/scratch-extension-docs/scratchx/images/load_ext_buttons.png)
+![](https://raw.githubusercontent.com/LLK/scratchx/wiki/images/load_ext_buttons.png)
 
 For help on creating SBX files / projects with pointers to Github-hosted JS files, see our [documentation on sharing here](#sharing-extensions).
 
@@ -77,7 +77,7 @@ Developers who have hosted their extensions (.js file) or sample projects (.sbx 
 
 Users can then visit that URL directly in their browsers or enter it into the homepage element on ScratchX.org:
 
-![](https://raw.githubusercontent.com/LLK/scratch-extension-docs/scratchx/images/open_ext_url.png)
+![](https://raw.githubusercontent.com/LLK/scratchx/wiki/images/open_ext_url.png)
 
 # Writing Extensions for ScratchX
 
