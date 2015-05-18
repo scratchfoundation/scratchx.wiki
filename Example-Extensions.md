@@ -11,6 +11,6 @@ Please add your extensions here for other developers to learn from.
 |[power_extension.js](https://github.com/LLK/scratchx/blob/master/power_extension.js)<br />Extension demonstrating a reporter block||||
 |[random_wait_extension.js](https://github.com/LLK/scratchx/blob/master/random_wait_extension.js)<br />Extension demonstrating a blocking command block||||
 |[speech_to_text_extension.js](https://github.com/LLK/scratchx/blob/master/speech_to_text_extension.js)<br />Extension using the JavaScript Speech API for speech to text||||
-|[text_to_speech_extension.js](https://github.com/LLK/scratchx/blob/master/text_to_speech_extension.js)<br />|||||
+|[text_to_speech_extension.js](https://github.com/LLK/scratchx/blob/master/text_to_speech_extension.js)<br />Extension using the JavaScript Speech API for text to speech||||
 |[text_to_speech_simple_extension.js](https://github.com/LLK/scratchx/blob/master/text_to_speech_simple_extension.js)<br />Extension demonstrating a simple version of the Text to Speech block|||
 |[weather_extension.js](https://github.com/LLK/scratchx/blob/master/weather_extension.js)<br />Extension demonstrating a blocking reporter block||x||
