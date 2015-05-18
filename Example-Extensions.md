@@ -1,9 +1,9 @@
 Please add your extensions here for other developers to learn from.
 
-|Name/Description |Hardware Required? |Web Based? |Example Project(s) |
-|:----------------|:-----------------:|:---------:|:-----------------:|
+|Name/Description |Hardware Required? |Software Required? |Web Based? |
+|:----------------|:-----------------:|:-----------------:|:---------:|
 |[alarm_extension.js](https://github.com/LLK/scratchx/blob/master/alarm_extension.js)<br />Extension demonstrating a hat block||||
-|[arduino_extension.js](http://khanning.github.io/scratch-arduino_extension)<br />Extension to control an Arduino from Scratch|x||[Examples](http://khanning.github.io/scratch-arduino_extension#examples)|
+|[arduino_extension.js](http://khanning.github.io/scratch-arduino_extension)<br />Extension to control an Arduino from Scratch<br />[Example projects](http://khanning.github.io/scratch-arduino_extension#examples)|x|||
 |[browser_extension.js](https://github.com/LLK/scratchx/blob/master/browser_extension.js)<br />Scratch Extension to demonstrate some simple web browser functionality||||
 |[joystickExtension.js](https://github.com/LLK/scratchx/blob/master/joystickExtension.js)<br />Joystick Scratch Extension|x|||
 |[localstorage_extension.js](https://github.com/LLK/scratchx/blob/master/localstorage_extension.js)<br />Extension using the JavaScript local Storage API||||
@@ -13,5 +13,5 @@ Please add your extensions here for other developers to learn from.
 |[speech_to_text_extension.js](https://github.com/LLK/scratchx/blob/master/speech_to_text_extension.js)<br />Extension using the JavaScript Speech API for speech to text||||
 |[text_to_speech_extension.js](https://github.com/LLK/scratchx/blob/master/text_to_speech_extension.js)<br />Extension using the JavaScript Speech API for text to speech||||
 |[text_to_speech_simple_extension.js](https://github.com/LLK/scratchx/blob/master/text_to_speech_simple_extension.js)<br />Extension demonstrating a simple version of the Text to Speech block|||
-|[weather_extension.js](https://github.com/LLK/scratchx/blob/master/weather_extension.js)<br />Extension demonstrating a blocking reporter block||x||
-|[xi4s.js](https://github.com/MrYsLab/xi/blob/master/clients/scratch/xi4s/xi4s.js)<br />Extension to simultaneously control multiple Arduino, Raspberry Pi and BeagleBlack micro-controllers. Requires server to be loaded - see https://github.com/MrYsLab/xi|x|
+|[weather_extension.js](https://github.com/LLK/scratchx/blob/master/weather_extension.js)<br />Extension demonstrating a blocking reporter block|||x|
+|[xi4s.js](https://github.com/MrYsLab/xi/blob/master/clients/scratch/xi4s/xi4s.js)<br />Extension to simultaneously control multiple Arduino, Raspberry Pi and BeagleBlack micro-controllers. Requires server to be loaded - see https://github.com/MrYsLab/xi|x|x||
