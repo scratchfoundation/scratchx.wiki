@@ -3,9 +3,10 @@ Please add your extensions here for other developers to learn from.
 |Name/Description |Hardware Required? |Software Required? |Web Based? |
 |:----------------|:-----------------:|:-----------------:|:---------:|
 |[alarm_extension.js](https://github.com/LLK/scratchx/blob/master/alarm_extension.js)<br />Extension demonstrating a hat block||||
-|[arduino_extension.js](http://khanning.github.io/scratch-arduino_extension)<br />Extension to control an Arduino from Scratch<br />[Example projects](http://khanning.github.io/scratch-arduino_extension#examples)|x|||
+|[arduino_extension.js](http://khanning.github.io/scratch-arduino-extension)<br />Extension to control an Arduino from Scratch<br />[Example projects](http://khanning.github.io/scratch-arduino_extension#examples)|x|||
 |[browser_extension.js](https://github.com/LLK/scratchx/blob/master/browser_extension.js)<br />Scratch Extension to demonstrate some simple web browser functionality||||
 |[joystickExtension.js](https://github.com/LLK/scratchx/blob/master/joystickExtension.js)<br />Joystick Scratch Extension|x|||
+|[leapmotion_extension.js](http://khanning.github.io/scratch-leapmotion-extension)<br />Extension to use the Leap Motion controller for hand and finger tracking<br />[Example projects](http://khanning.github.io/scratch-leapmotion-extension#examples)|x|||
 |[localstorage_extension.js](https://github.com/LLK/scratchx/blob/master/localstorage_extension.js)<br />Extension using the JavaScript local Storage API||||
 |[picoExtension.js](https://github.com/LLK/scratchx/blob/master/picoExtension.js)<br />PicoBoard Scratch Extension|x|||
 |[power_extension.js](https://github.com/LLK/scratchx/blob/master/power_extension.js)<br />Extension demonstrating a reporter block||||
