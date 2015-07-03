@@ -9,7 +9,7 @@ Please add your extensions here for other developers to learn from.
 |[joystickExtension.js](https://github.com/LLK/scratchx/blob/master/joystickExtension.js)<br />Joystick Scratch Extension|x|||
 |[leapmotion_extension.js](http://khanning.github.io/scratch-leapmotion-extension)<br />Extension to use the Leap Motion controller for hand and finger tracking<br />[Example projects](http://khanning.github.io/scratch-leapmotion-extension#examples)|x|||
 |[localstorage_extension.js](https://github.com/LLK/scratchx/blob/master/localstorage_extension.js)<br />Extension using the JavaScript local Storage API||||
-|[mcpi-scratch.js](https://rawgit.com/jbaragry/mcpi-scratch/master/mcpi-scratch.js)<br/>Extension to add blocks to Minecraft from Scratch<br/>Requires MCPI-Scratch python app to bridge calls from ScratchX to Minecraft. See the [github page](http://jbaragry.github.io/mcpi-scratch/) for more information||x||
+|[mcpi-scratch.js](https://rawgit.com/jbaragry/mcpi-scratch/master/mcpi-scratch.js)<br/>Extension to add blocks to Minecraft from Scratch<br/>Requires MCPI-Scratch python app to bridge calls from ScratchX to Minecraft. See the [mcpi-scratch github page](http://jbaragry.github.io/mcpi-scratch/) for more information||x||
 |[picoExtension.js](https://github.com/LLK/scratchx/blob/master/picoExtension.js)<br />PicoBoard Scratch Extension|x|||
 |[power_extension.js](https://github.com/LLK/scratchx/blob/master/power_extension.js)<br />Extension demonstrating a reporter block||||
 |[random_wait_extension.js](https://github.com/LLK/scratchx/blob/master/random_wait_extension.js)<br />Extension demonstrating a blocking command block||||
