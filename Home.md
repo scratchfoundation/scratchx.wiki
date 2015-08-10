@@ -541,7 +541,10 @@ Scratch extensions make it possible for Scratch to interface with external hardw
 Experimental Extensions are extensions created for Scratch by the community; they are not managed or endorsed by Scratch in any way. Experimental Extensions can run only in the ScratchX environment. Official Extensions can be found and run from within Scratch 2.0 (both [online](https://scratch.mit.edu) and [offline](https://scratch.mit.edu/scratch2download/_) editors), accessible in the ‘More Blocks’ section of the blocks menu. 
 
 ##How can I make my extension Official? 
-At this time, we’re focused on building a library of Experimental Extensions on the ScratchX platform. We plan to work with developers over time to bring many of these Experimental Extensions into Scratch as official extensions. If you’d like to suggest your extension be highlighted on ScratchX, please email us at: scratch-extensions@scratch.mit.edu
+At this time, we’re focused on gathering a number of Experimental Extensions to post on the ScratchX site. We plan to work with developers over time to bring many of these Experimental Extensions into Scratch as official extensions. 
+
+##How do I submit my extension for consideration on ScratchX?
+If you’d like to suggest your extension be highlighted on Scratch, please email us at scratch-extensions@scratch.mit.edu. We’ll be in touch!
 
 ##What are the criteria for being added to the ScratchX library?
 Here are some of the criteria we’ll be using to decide whether or not to add an extension to the library:
@@ -553,7 +556,10 @@ Here are some of the criteria we’ll be using to decide whether or not to add a
 * Content (age-appropriate, copyright infringement)
 
 ##Where can I find example Experimental Extensions to play around with?
-We have linked to a few example extensions on the [ScratchX](http://scratchx.org) homepage. We plan to highlight additional extensions in the coming months in a ScratchX library.
+You can find a number of highlighted extensions on ScratchX on the ['All Extensions' page](http://scratchx.org#extensions). There is also a community-curated list of extensions that can be found on [the ScratchX wiki](/LLK/scratchx/wiki/Example-Extensions).
+
+##How should I license my extension in order to be compatible with ScratchX? 
+Since you’re hosting your extension on your own GitHub account, you don’t have to worry right now about licensing your extension in any particular way for use on the ScratchX page. However, developers whose extensions are added to the main Scratch site will need to license their work to be compatible with the main Scratch code under GPL v2.0.
 
 ##Who can make an extension?
 Developers with a [GitHub](https://github.com) account and a knowledge of JavaScript can create and test Experimental Extensions on ScratchX. To learn more about how to make extensions, see our [documentation here](#writing-extensions-for-scratchx)
