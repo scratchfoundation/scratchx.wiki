@@ -544,7 +544,7 @@ Experimental Extensions are extensions created for Scratch by the community; the
 At this time, we’re focused on gathering a number of Experimental Extensions to post on the ScratchX site. We plan to work with developers over time to bring many of these Experimental Extensions into Scratch as official extensions. 
 
 ##How do I submit my extension for consideration on ScratchX?
-If you’d like to suggest your extension be highlighted on Scratch, please email us at scratch-extensions@scratch.mit.edu. We’ll be in touch!
+If you’d like to suggest your extension be highlighted on ScratchX, please email us at scratch-extensions@scratch.mit.edu. We’ll be in touch!
 
 ##What are the criteria for being added to the ScratchX library?
 Here are some of the criteria we’ll be using to decide whether or not to add an extension to the library:
