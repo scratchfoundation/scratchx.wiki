@@ -378,7 +378,7 @@ The value returned by `_getStatus()` corresponds to the color of the status 'lig
 
 The details of the `hardware_info` parameter and the `_deviceConnected()` and `_deviceRemoved()` methods are described below in sections specific to each type of device.
 
-*_API Note: The hardware API is still somewhat experimental and may change in the future. In particular, we will soon be making a change to methods that return hardware data, such as `read()` for HID devices: these methods will take a callback in instead of returning data directly. This change is necessary to improve compatibility and allow us to expand the variety of environments in which hardware extensions are available._*
+*_API Note: The hardware API is still somewhat experimental and may change in the future. In particular, we recently made a change to methods that return hardware data, such as `read()` for HID devices: these methods now take a callback instead of returning data directly. This change is necessary to improve compatibility and allow us to expand the variety of environments in which hardware extensions are available._*
 
 ### USB HID Support
 _An example HID device extension is available [here](https://github.com/LLK/scratch-extension-docs/blob/master/joystickExtension.js)._
@@ -394,20 +394,25 @@ The `vendor` and `product` values indicate the USB vendor and product ID of the 
 If a device is connected with matching vendor and product IDs, Scratch will call the `_deviceConnected()` method on your extension and pass an object representing that device. Your `_deviceConnected()` method should keep track of the device object and set up communication as necessary for your needs. For example, this will start polling the device for new HID data every 20 milliseconds:
 ```javascript
 var poller = null;
-ext._deviceConnected = function(dev) {
-    if(device) return;
+function deviceOpened(dev) {
+    // if device fails to open, forget about it
+    if (dev == null) device = null;
 
-    device = dev;
-    device.open();
-
+    // otherwise start polling
     poller = setInterval(function() {
         rawData = device.read();
     }, 20);
 };
+ext._deviceConnected = function(dev) {
+    if(device) return;
+
+    device = dev;
+    device.open(deviceOpened);
+};
 ```
 
 Once a connection to your device is established, your extension may use the `read()` and `write()` methods on the device object to communicate with it. These methods use [ArrayBuffer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Typed_arrays) objects to contain data being sent or received.
-* `device.read(48)` will attempt to read 48 bytes of data and return an ArrayBuffer containing any data successfully read. Note that one packet of HID data is 48 bytes. *_This method is likely to change soon. See the API Note above._*
+* `device.read(48, callback)` will attempt to read 48 bytes of data and call `callback` with an ArrayBuffer containing any data successfully read. Note that one packet of HID data is 48 bytes. *_This method recently changed. See the API Note above._*
 * `device.write(buffer)` will send the given ArrayBuffer's data to the device.
 
 Your extension will also be notified if a matching device is disconnected, allowing your extension a chance to stop communication:
@@ -437,7 +442,7 @@ var serial_info = {type: 'serial'};
 ScratchExtensions.register('Example', descriptor, ext, serial_info);
 ```
 
-Your extension's `_deviceConnected()` method will be called for each serial port present on the computer. Your extension is responsible for checking if a suitable device is attached to that port and continuing on to the next port if necessary. Do not assume that the first time Scratch calls your `_deviceConnected()` will correspond to your device's serial port. The PicoBoard extension shows an example of how to deal with this situation: if no valid PicoBoard communication is received on a given port withing a particular timeout, the extension assumes that there is no PicoBoard on that port and continues scanning to the next port.
+Your extension's `_deviceConnected()` method will be called for each serial port present on the computer. Your extension is responsible for checking if a suitable device is attached to that port and continuing on to the next port if necessary. Do not assume that the first time Scratch calls your `_deviceConnected()` will correspond to your device's serial port. The PicoBoard extension shows an example of how to deal with this situation: if no valid PicoBoard communication is received on a given port within a particular timeout, the extension assumes that there is no PicoBoard on that port and continues scanning to the next port.
 ```javascript
 var potentialDevices = [];
 ext._deviceConnected = function(dev) {
@@ -451,7 +456,7 @@ ext._deviceConnected = function(dev) {
 
 To communicate with a given serial port, your extension should open it with whichever options are appropriate for your device. These parameters are based on [Boost.Asio's serial port options](http://www.boost.org/doc/libs/1_50_0/doc/html/boost_asio/reference/serial_port_base.html). For a PicoBoard:
 ```javascript
-device.open({ stopBits: 0, bitRate: 38400, ctsFlowControl: 0 });
+device.open({ stopBits: 0, bitRate: 38400, ctsFlowControl: 0 }, deviceOpened);
 ```
 The full set of options available for a serial port are as follows:
 
