@@ -381,7 +381,7 @@ The details of the `hardware_info` parameter and the `_deviceConnected()` and `_
 *_API Note: The hardware API is still somewhat experimental and may change in the future. In particular, we recently made a change to methods that return hardware data, such as `read()` for HID devices: these methods now take a callback instead of returning data directly. This change is necessary to improve compatibility and allow us to expand the variety of environments in which hardware extensions are available._*
 
 ### USB HID Support
-_An example HID device extension is available [here](https://github.com/LLK/scratch-extension-docs/blob/master/joystickExtension.js)._
+_An example HID device extension is available [here](https://github.com/LLK/scratchx/blob/master/joystickExtension.js)._
 _More information about the HID protocol is available [here](http://www.usb.org/developers/devclass_docs/HID1_11.pdf)._
 
 To let the extension system know that your extension is interested in USB HID devices, pass an object like this for the `hardware_info` parameter of the `register()` method:
@@ -434,7 +434,7 @@ ext._shutdown = function() {
 ```
 
 ### Serial Device Support
-_An example serial device extension is available [here](https://github.com/LLK/scratch-extension-docs/blob/master/picoExtension.js)._
+_An example serial device extension is available [here](https://github.com/LLK/scratchx/blob/master/picoExtension.js)._
 
 To let the extension system know that your extension is interested in serial devices, pass an object like this for the `hardware_info` parameter of the `register()` method:
 ```javascript
