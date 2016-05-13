@@ -5,7 +5,7 @@ Please add your extensions here for other developers to learn from.
 |[alarm_extension.js](https://github.com/LLK/scratchx/blob/master/alarm_extension.js)<br />Extension demonstrating a hat block||||
 |[arduino_extension.js](http://khanning.github.io/scratch-arduino-extension)<br />Extension to control an Arduino from Scratch<br />[Example projects](http://khanning.github.io/scratch-arduino_extension#examples)|x|||
 |[browser_extension.js](https://github.com/LLK/scratchx/blob/master/browser_extension.js)<br />Scratch Extension to demonstrate some simple web browser functionality||||
-|[chocopieExtension.js](http://remoted.github.io/scratch-chocopie-extension/)<br />Extension to control an Chocopi from Scratch<br />||||
+|[chocopieExtension.js](http://remoted.github.io/scratch-chocopie-extension/)<br />Extension to manipulate an Chocopi Board from Scratch<br />||||
 |[iss_extension.js](http://khanning.github.io/scratch-isstracker-extension)<br />Scratch Extension to track the International Space Station|||x|
 |[joystickExtension.js](https://github.com/LLK/scratchx/blob/master/joystickExtension.js)<br />Joystick Scratch Extension|x|||
 |[leapmotion_extension.js](http://khanning.github.io/scratch-leapmotion-extension)<br />Extension to use the Leap Motion controller for hand and finger tracking<br />[Example projects](http://khanning.github.io/scratch-leapmotion-extension#examples)|x|||
