@@ -498,15 +498,15 @@ ScratchX does not host JavaScript extensions. Instead, we provide a way to link 
 
 The first step is to set up a [Github account](https://github.com/) if you don’t already have one, and push your JS file and/or SBX file to a [Github page](https://pages.github.com/). You will also need to [set up a crossdomain.xml file](#user-content-setting-up-crossdomainxml).
 
-ScratchX can automatically load an extension or project specified on its URL. To do this, simply add `?url=http://...` to the end of the ScratchX URL. For example, if your extension is at `http://user.github.io/repository/extension.js` then your ScratchX URL would be:
+ScratchX can automatically load an extension or project specified on its URL. To do this, simply add `?url=https://...` to the end of the ScratchX URL. For example, if your extension is at `https://user.github.io/repository/extension.js` then your ScratchX URL would be:
 
-`http://scratchx.org/?url=http://user.github.io/repository/extension.js`
+`http://scratchx.org/?url=https://user.github.io/repository/extension.js`
 
 Just as saving a project from Scratch keeps track of the extensions used by the project, saving a project .sbx file from ScratchX keeps track of the GitHub URLs of the experimental extensions in use. As an extension author, this means that you can save an example project and share that .sbx file to give others an idea of what can be done with your extension.
 
-You can construct a URL for a project .sbx file the same way as for an extension. For example, if your project is at `http://user.github.io/repository/example.sbx` then your ScratchX URL would be:
+You can construct a URL for a project .sbx file the same way as for an extension. For example, if your project is at `https://user.github.io/repository/example.sbx` then your ScratchX URL would be:
 
-`http://scratchx.org/?url=http://user.github.io/repository/example.sbx`
+`http://scratchx.org/?url=https://user.github.io/repository/example.sbx`
 
 Clicking on these URLs will open a ScratchX editor with your extension and/or project data loaded from Github. You can now share that link with the world!
 
@@ -514,7 +514,7 @@ Clicking on these URLs will open a ScratchX editor with your extension and/or pr
 
 In order for ScratchX to load your extensions and sample projects from GitHub Pages, you will need to put a file called `crossdomain.xml` into your user or organization repository. This security file lets Flash know that it is allowed to load resources from your site. It will grant Flash access to files on your public repositories, but will not grant access to any private repositories. For more information about crossdomain.xml, please see [this article on Adobe Developer Connection](http://www.adobe.com/devnet/adobe-media-server/articles/cross-domain-xml-for-streaming.html).
 
-Please note that the `crossdomain.xml` file must be in the root of the host. That is, if your extension file is at `http://user.github.io/repository/extension.js` then Flash will look for `http://user.github.io/crossdomain.xml`. This means that the `crossdomain.xml` file cannot be a part of a project repository.
+Please note that the `crossdomain.xml` file must be in the root of the host. That is, if your extension file is at `https://user.github.io/repository/extension.js` then Flash will look for `https://user.github.io/crossdomain.xml`. This means that the `crossdomain.xml` file cannot be a part of a project repository.
 
 Follow these steps to set up a basic `crossdomain.xml` that will grant access only to ScratchX:
 
@@ -526,7 +526,7 @@ Here is an example `crossdomain.xml` suitable for use with ScratchX:
 ```XML
 <cross-domain-policy xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.adobe.com/xml/schemas/PolicyFile.xsd">
   <site-control permitted-cross-domain-policies="master-only"/>
-  <allow-access-from domain="scratchx.org"/>
+  <allow-access-from domain="scratchx.org" secure="false"/>
   <allow-access-from domain="llk.github.io"/>
 </cross-domain-policy>
 ```
