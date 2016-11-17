@@ -2,7 +2,8 @@
 
 1. [Introduction](#introduction)
 1. [Using ScratchX](#using-scratchx)
-   1. [Load a JavaScript extension file](#load-a-javascript-file-hosted-on-github)
+   1. [Load a Javascript extension file](#load-a-javascript-file)
+   1. [Load a JavaScript extension file hosted on Github](#load-a-javascript-file-hosted-on-github)
    1. [Open an SBX file](#open-an-sbx-file)
    1. [Open a ScratchX link](#open-a-scratchx-link)
 1. [Writing Extensions for ScratchX](#writing-extensions-for-scratchx)
@@ -34,6 +35,16 @@ This documentation serves as a guide for developers who want to create Experimen
 # Using ScratchX
 
 The ScratchX interface is very similar to the Scratch 2.0 interface with the exception of a set of features for loading Experimental Extensions. You can load your extension into ScratchX in the following ways:
+
+## Load a Javascript file
+
+The quickest way to get started is to create a file on your computer called 'extension.js' and load it into the ScratchX editor:
+
+- Visit [http://scratchx.org/#scratch](http://scratchx.org/#scratch)
+- Shift-click on the "Load Experimental Extension" button
+- Navigate to your extension.js file and open it
+
+You extension should load, and the new blocks you have defined should appear in the "More Blocks" area.
 
 ## Load a JavaScript file hosted on Github
 
