@@ -38,13 +38,15 @@ The ScratchX interface is very similar to the Scratch 2.0 interface with the exc
 
 ## Load a Javascript file
 
-The quickest way to get started is to load an extension file into the ScratchX editor. There is a simple example that loads a "random wait" block [here](https://raw.githubusercontent.com/LLK/scratchx/master/random_wait_extension.js). Next:
+The quickest way to get started is to load an extension file into the ScratchX editor. There is a simple example that loads a "random wait" block [here](https://raw.githubusercontent.com/LLK/scratchx/master/random_wait_extension.js). Save that file and then:
 
 - Visit [http://scratchx.org/#scratch](http://scratchx.org/#scratch)
 - Shift-click on the "Load Experimental Extension" button
 - Navigate to your extension file and open it
 
-You extension should load, and the new blocks you have defined should appear in the "More Blocks" area.
+Your extension should load, and the new blocks it defines should appear in the "More Blocks" area. 
+
+Now, when you modify and save the extension file, you can reload it using the button next to the extension name to see your changes.
 
 ## Load a JavaScript file hosted on Github
 
