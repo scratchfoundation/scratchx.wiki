@@ -20,3 +20,4 @@ Please add your extensions here for other developers to learn from.
 |[weather_extension.js](https://github.com/LLK/scratchx/blob/master/weather_extension.js)<br />Extension demonstrating a blocking reporter block|||x|
 |[xi4s.js](https://github.com/MrYsLab/xi/blob/master/clients/scratch/xi4s/xi4s.js)<br />Extension to simultaneously control multiple Arduino, Raspberry Pi and BeagleBone Black micro-controllers. Requires server to be loaded - see https://github.com/MrYsLab/xi|x|x||
 |[countryInfo.js](http://nathanfi.github.io/ScratchX/CountryInfo/CountryInfo.js)<br />Extension to access scores of information on any country in the world|||x|
+|[ext.js](http://ftscratch.github.io/ROBO-TXT/src/ext.js)<br />Extension to enable use of the fischertechnik ROBOTICS TXT Controller on PCS or notebooks |x|||
