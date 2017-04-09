@@ -6,6 +6,8 @@ Please add your extensions here for other developers to learn from.
 |[arduino_extension.js](http://khanning.github.io/scratch-arduino-extension)<br />Extension to control an Arduino from Scratch<br />[Example projects](http://khanning.github.io/scratch-arduino_extension#examples)|x|||
 |[browser_extension.js](https://github.com/LLK/scratchx/blob/master/browser_extension.js)<br />Scratch Extension to demonstrate some simple web browser functionality||||
 |[chocopieExtension.js](https://github.com/remoted/scratch-chocopi-extension)<br />Extension to manipulate an Chocopi Board from Scratch<br />||||
+|[countryInfo.js](http://nathanfi.github.io/ScratchX/CountryInfo/CountryInfo.js)<br />Extension to access scores of information on any country in the world|||x|
+|[ext.js](http://ftscratch.github.io/ROBO-TXT/src/ext.js)<br />Extension to enable use of the fischertechnik ROBOTICS TXT Controller on PCS or notebooks |x|||
 |[iss_extension.js](http://khanning.github.io/scratch-isstracker-extension)<br />Scratch Extension to track the International Space Station|||x|
 |[joystickExtension.js](https://github.com/LLK/scratchx/blob/master/joystickExtension.js)<br />Joystick Scratch Extension|x|||
 |[leapmotion_extension.js](http://khanning.github.io/scratch-leapmotion-extension)<br />Extension to use the Leap Motion controller for hand and finger tracking<br />[Example projects](http://khanning.github.io/scratch-leapmotion-extension#examples)|x|||
@@ -19,5 +21,3 @@ Please add your extensions here for other developers to learn from.
 |[text_to_speech_simple_extension.js](https://github.com/LLK/scratchx/blob/master/text_to_speech_simple_extension.js)<br />Extension demonstrating a simple version of the Text to Speech block|||
 |[weather_extension.js](https://github.com/LLK/scratchx/blob/master/weather_extension.js)<br />Extension demonstrating a blocking reporter block|||x|
 |[xi4s.js](https://github.com/MrYsLab/xi/blob/master/clients/scratch/xi4s/xi4s.js)<br />Extension to simultaneously control multiple Arduino, Raspberry Pi and BeagleBone Black micro-controllers. Requires server to be loaded - see https://github.com/MrYsLab/xi|x|x||
-|[countryInfo.js](http://nathanfi.github.io/ScratchX/CountryInfo/CountryInfo.js)<br />Extension to access scores of information on any country in the world|||x|
-|[ext.js](http://ftscratch.github.io/ROBO-TXT/src/ext.js)<br />Extension to enable use of the fischertechnik ROBOTICS TXT Controller on PCS or notebooks |x|||
