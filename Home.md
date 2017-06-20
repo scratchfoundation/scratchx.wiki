@@ -583,10 +583,10 @@ Since you’re hosting your extension on your own GitHub account, you don’t ha
 ## Who can make an extension?
 Developers with a [GitHub](https://github.com) account and a knowledge of JavaScript can create and test Experimental Extensions on ScratchX. To learn more about how to make extensions, see our [documentation here](#writing-extensions-for-scratchx)
 
-##How do I create a Scratch extension?
+## How do I create a Scratch extension?
 You can learn more about how to create a Scratch extension [in our documentation here](#sharing-extensions)
 
-##How do I share my Experimental Extensions?
+## How do I share my Experimental Extensions?
 The easiest way to share your experimental extension is to create a scratchx.org url that points to your extension (hosted on GitHub). You can learn more about [sharing your extension here](#sharing-extensions). 
 
 ## What is an .sbx file? 
