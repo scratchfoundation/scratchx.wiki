@@ -332,7 +332,8 @@ var descriptor = {
         lessMore: ['<', '>'],
         eNe: ['=','not =']
     },
-    url: 'http://info.scratch.mit.edu/WeDo'
+    url: 'http://info.scratch.mit.edu/WeDo',
+    displayName: 'LEGO WeDo 1.0'
 };
 ```
 
@@ -362,6 +363,10 @@ For example, the `setMotorDirection` block in the example above includes `%m.mot
 ### URL
 
 The `url` property refers to a web page which describes the extension. Ideally, this page would describe each block, give examples, and identify any hardware or software required to use the extension. If the user clicks the `'About [extension name]...'` menu item within Scratch, this is the URL that will be opened.
+
+### Display Name
+
+If present, the `displayName` property will be used instead of the name given to `ScratchExtensions.register` when the extension is displayed to the user, such as in the Extension header in the More Blocks Scratch palette.
 
 ## Hardware Support
 
