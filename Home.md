@@ -1,5 +1,6 @@
 # Contents
 
+1. ***[No longer Supported](#no-longer-supported)***
 1. [Introduction](#introduction)
 1. [Using ScratchX](#using-scratchx)
    1. [Load a Javascript extension file](#load-a-javascript-file)
@@ -22,7 +23,10 @@
       1. [Serial Device Support](#serial-device-support)
 1. [Sharing Extensions](#sharing-extensions)
 1. [Developer FAQ](#developer-faq)
- 
+
+# No Longer Supported 
+
+ScratchX is now archived and no longer supported because Adobe Flash has reached end of life. If you're interested in developing extensions for Scratch, please visit the [Scratch-GUI](https://github.com/scratchfoundation/scratch-gui) repo as a starting point for building a local version of the Scratch editor. It can be linked to your local version of [Scratch-VM](https://github.com/scratchfoundation/scratch-vm), where you can create your own extensions.
 
 # Introduction
 
